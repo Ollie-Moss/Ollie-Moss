@@ -8,11 +8,11 @@ const aboutMe = {
     occupation: "Developer @ Sentify",
     editor: "neovim",
     qualification: {
-                name: "Bachelor of Information Technology",
-                level: 7,
-                status: "Completed",
-                insitution: "NMIT (Nelson Marlborough Institute of Technology)",
-              },
+        name: "Bachelor of Information Technology",
+        level: 7,
+        status: "Completed",
+        insitution: "NMIT (Nelson Marlborough Institute of Technology)",
+    },
     languages: ["Typescript", "Javascript", "Python", "C#", "C++", "SQL"],
     technologies: ["React", "Git", "OpenGL"],
 };
