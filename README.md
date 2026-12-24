@@ -5,8 +5,7 @@
 ```ts
 const aboutMe = { 
     name: "Ollie Moss",
-    occupation: "Graduate Developer",
-    company: "Sentify",
+    occupation: "Developer @ Sentify",
     editor: "neovim",
     qualification: {
                 name: "Bachelor of Information Technology",
