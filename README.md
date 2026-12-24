@@ -13,8 +13,8 @@ const aboutMe = {
         status: "Completed",
         insitution: "NMIT (Nelson Marlborough Institute of Technology)",
     },
-    languages: ["Typescript", "Javascript", "Python", "C#", "C++", "SQL"],
-    technologies: ["React", "Git", "OpenGL"],
+    languages: ["Typescript", "Javascript", "Python", "C#", "C++", "SQL", "odin"],
+    technologies: ["React", "Git", "OpenGL", "Bun", "Pulumi", "AWS"],
 };
 ```
 
